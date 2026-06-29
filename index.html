@@ -6,36 +6,33 @@
     </head>
     <body>
         <header>
-        <h1>🏦 Simple Bank</h1>
-        <p>Manage your accounts with ease</p>
+            <h1>🏦 Simple Bank</h1>
+            <p>Manage your accounts with ease</p>
         </header>
         <main>
-        <section>
-        <h2>Account Actions</h2>
-        <div class="button-group"> 
-        </section>
-<!-- Owner name input -->
-<input type="text" placeholder="Owner name" />
-<button class="btn-primary">Create Account</button>
-<button class="btn-danger">Withdraw</button>
-<button class="btn-transfer">Transfer</button>
-<button>Deposit</button>
-
-</div>
-<section>
-
-<h2>Accounts</h2>
-<ul>
-    <li>Anislava - 10000$</li>
-    <li>John - 5000$</li>
-    <li>Jane - 7500$</li>
-</ul>
-</section>
-</main>
-<footer>
-<p>Simple Bank — C# Exercise converted to HTML</p>
-</footer>
-<script src="bank.js"></script>
-</body>
-    
+            <section>
+                <h2>Account Actions</h2>
+                <div class="form-grid">
+                    <input id="owner-name" type="text" placeholder="Owner name" />
+                    <input id="amount" type="number" min="0" step="0.01" placeholder="Amount" />
+                    <input id="target-owner" type="text" placeholder="Target owner" />
+                </div>
+                <div class="button-group">
+                    <button id="create-account" class="btn-primary">Create Account</button>
+                    <button id="deposit-button">Deposit</button>
+                    <button id="withdraw-button" class="btn-danger">Withdraw</button>
+                    <button id="transfer-button" class="btn-transfer">Transfer</button>
+                </div>
+                <p id="status" class="status success" role="status" aria-live="polite">Ready.</p>
+            </section>
+            <section>
+                <h2>Accounts</h2>
+                <ul id="account-list"></ul>
+            </section>
+        </main>
+        <footer>
+            <p>Simple Bank — C# Exercise converted to HTML</p>
+        </footer>
+        <script src="./bank.js" defer></script>
+    </body>
 </html>
